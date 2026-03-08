@@ -1,0 +1,76 @@
+.Titulo {
+    border: 5px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #4F7ED1;
+}
+.imagens {
+    border: 5px solid #403242;
+    border-radius: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 246px;
+    height: 246px;
+}
+.caixa {
+    background-color: #9BE59B;
+    width: auto;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #817162;
+}
+.descricao{
+    background-color: rgb(149, 183, 255);
+    width: auto;
+    height: 11.62%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+p {
+    margin: 0;
+}
+h1 {
+    margin: 0;
+}
+.compre {
+    width: auto;
+    height: 300px;
+    background-color: #817162;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Aolbtn {
+    width: 150px;
+    height: 150px;
+}
+#titulocompre {
+  width: 100%; 
+  background-color: rgb(119, 64, 12); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.Mudar {
+    background-color: #4F7ED1;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+.Mudar:hover{
+    background-color: #005dfd;
+}
